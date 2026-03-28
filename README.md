@@ -32,3 +32,9 @@ npm install
 ```bash
 ionic serve
 ```
+
+<p align="center">
+  <img src="screenshots/Inicial.png" width="300" alt="Tela Inicial do Cartão">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="screenshots/Sobre.png" width="300" alt="Tela Sobre">
+</p>
