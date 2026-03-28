@@ -1,27 +1,55 @@
-#container {
-  text-align: center;
-
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
-}
-
-#container strong {
+Ion-content strong {
   font-size: 20px;
   line-height: 26px;
 }
 
-#container p {
-  font-size: 16px;
-  line-height: 22px;
-
-  color: #8c8c8c;
-
-  margin: 0;
+ion-content {
+  --background: url("../../assets/ChatGPT\ Image\ 28\ de\ mar.\ de\ 2026\,\ 19_01_21.png") no-repeat center center fixed;
+  text-align: center;
 }
 
-#container a {
+
+Ion-toolbar {
+  --background: url("../../assets/Header.png");
+  font-family: monospace;
+}
+
+img {
+  height: 30vh;
+  border-radius: 50%;
+  margin: auto;
+  margin-top: 10px;
+  display: block;
+  border: 3px solid rgba(49, 0, 163, 0.32);
+}
+
+Ion-content a {
   text-decoration: none;
+}
+
+h3 {
+  margin-top: 10px;
+  margin-bottom: 0px;
+  font-family: monospace;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+div {
+  display: flex;
+  justify-content: space-around;
+
+}
+
+div h4 {
+  font-size: 13px;
+
+}
+
+ion-button {
+  margin-top: 60px;
+  margin-bottom: 20px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: white;
+  --background: rgb(49, 0, 163);
 }
